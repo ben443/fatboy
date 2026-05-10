@@ -1,0 +1,6 @@
+{
+  "appId": "com.fatboyscrabler.app",
+  "appName": "scrambler-app",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
