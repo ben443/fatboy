@@ -372,3 +372,17 @@ export default function App() {
               {[
                 { title: "Remove the Wheel", text: "Shift to the smallest cog (rear). Loosen the axle and drop the wheel out of the frame. This gives you clear access to the caliper." },
                 { title: "Remove Old Pads", text: "Use needle-nose pliers to straighten the cotter pin or a 3mm hex to remove the retaining bolt. Slide the old pads and
+ spring out from the top of the caliper." }
+              ].map((step, idx) => (
+                <div key={idx} className="bg-white dark:bg-zinc-900 p-4 rounded-xl border border-zinc-200 dark:border-zinc-800">
+                  <h3 className="font-bold text-zinc-900 dark:text-zinc-100">{step.title}</h3>
+                  <p className="text-zinc-600 dark:text-zinc-400 text-sm mt-1">{step.text}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        )}
+      </main>
+    </div>
+  );
+}
